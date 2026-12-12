@@ -66,6 +66,8 @@ The dataset used in this project contains patient-level information related to E
 
 ## 📈 Dashboard Overview
 
+![Dashboard](docs/Dashboard.png)
+
 ---
 
 ## 🛠️ Tools & Technologies Used
